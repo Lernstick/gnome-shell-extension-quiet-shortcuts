@@ -1,3 +1,9 @@
+gnome-shell-extension-quiet-shortcuts (5) lernstick-14; urgency=medium
+
+  * Update for GNOME 51,52,53
+
+ -- Jörg Berkel <joerg.berkel@bfh.ch>  Tue, 15 Dec 2026 08:17:00 +0100
+
 gnome-shell-extension-quiet-shortcuts (4) lernstick-13; urgency=medium
 
   * fix meta import and add app to permission store
